@@ -8,6 +8,7 @@ public class TestSuite {
   public static Test suite() {
     GWTTestSuite suite = new GWTTestSuite();
     suite.addTestSuite(GreetingDialogBoxGwtTests.class);
+    suite.addTestSuite(ClientCodeGwtTests.class);
     return suite;
   }
 }
